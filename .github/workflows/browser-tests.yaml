@@ -8,6 +8,7 @@ on:
 
 jobs:
     symfony-cache:
+        if: github.repository_owner == 'ibexa'
         name: "Symfony Cache integration tests"
         uses: ibexa/gh-workflows/.github/workflows/behat-ddev.yml@main
         secrets: inherit
@@ -19,6 +20,7 @@ jobs:
             setup-phase-2: '--mode=standard --profile=httpCache --suite=setup'
             test-suite: '--mode=standard --profile=httpCache --suite=symfonycache'
     varnish9:
+        if: github.repository_owner == 'ibexa'
         name: "Varnish 9 integration tests"
         uses: ibexa/gh-workflows/.github/workflows/behat-ddev.yml@main
         secrets: inherit
@@ -31,6 +33,7 @@ jobs:
             setup-phase-1: '--mode=standard --profile=httpCache --suite=setup'
             test-suite: '--mode=standard --profile=httpCache --suite=varnish9'
     varnish9-trusted-proxy:
+        if: github.repository_owner == 'ibexa'
         name: "Varnish 9 integration tests (trusted proxy)"
         uses: ibexa/gh-workflows/.github/workflows/behat-ddev.yml@main
         secrets: inherit
@@ -44,6 +47,7 @@ jobs:
             setup-phase-1: '--mode=standard --profile=httpCache --suite=setup'
             test-suite: '--mode=standard --profile=httpCache --suite=varnish-trusted-proxy'
     varnish9-translation-aware:
+        if: github.repository_owner == 'ibexa'
         name: "Varnish 9 integration tests (translation-aware)"
         uses: ibexa/gh-workflows/.github/workflows/behat-ddev.yml@main
         secrets: inherit
@@ -57,6 +61,7 @@ jobs:
             setup-phase-2: '--mode=standard --profile=httpCache --suite=setup'
             test-suite: '--mode=standard --profile=httpCache --suite=varnish9-translation-aware'
     varnish9-token:
+        if: github.repository_owner == 'ibexa'
         name: "Varnish 9 integration tests with invalidate token"
         uses: ibexa/gh-workflows/.github/workflows/behat-ddev.yml@main
         secrets: inherit
