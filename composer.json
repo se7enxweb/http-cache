@@ -5,7 +5,7 @@
     "license": "(GPL-2.0-only or proprietary)",
     "replace": {
         "ezsystems/ezplatform-http-cache": "*",
-        "ibexa/http-cache": "*"
+        "ibexa/http-cache": "^6.0"
     },
     "authors": [
         {
