@@ -1,10 +1,11 @@
 {
-    "name": "ibexa/http-cache",
+    "name": "se7enxweb/http-cache",
     "description": "HTTP cache handling for Ibexa DXP.",
     "type": "ibexa-bundle",
     "license": "(GPL-2.0-only or proprietary)",
     "replace": {
-        "ezsystems/ezplatform-http-cache": "*"
+        "ezsystems/ezplatform-http-cache": "*",
+        "ibexa/http-cache": "*"
     },
     "authors": [
         {
@@ -13,7 +14,7 @@
         }
     ],
     "require": {
-        "php": ">=8.5",
+        "php": ">=8.4",
         "friendsofsymfony/http-cache": "^3.1.2",
         "friendsofsymfony/http-cache-bundle": "^3.3",
         "ibexa/core": "~6.0.x-dev",
