@@ -24,7 +24,7 @@ use Ibexa\Behat\Core\Context\FileContext;
 use Ibexa\Behat\Core\Context\TimeContext;
 use Ibexa\HttpCache\Behat\Context\ProxyHeaderContext;
 
-$varnishFeaturesPath = '%paths.base%/vendor/se7enxweb/http-cache/features/varnish';
+$varnishFeaturesPath = '%paths.base%/vendor/ibexa/http-cache/features/varnish';
 
 $browserContexts = [
     TestContext::class,
@@ -44,7 +44,7 @@ return (new Config())
     ->withProfile((new Profile('httpCache'))
         ->withSuite((new Suite('symfonycache'))
             ->withContexts(...$browserContexts)
-            ->withPaths('%paths.base%/vendor/se7enxweb/http-cache/features/symfony'))
+            ->withPaths('%paths.base%/vendor/ibexa/http-cache/features/symfony'))
         ->withSuite((new Suite('varnish6'))
             ->withContexts(...$varnishContexts)
             ->withPaths($varnishFeaturesPath)
@@ -74,13 +74,13 @@ return (new Config())
                 LanguageContext::class,
                 RoleContext::class
             )
-            ->withPaths('%paths.base%/vendor/se7enxweb/http-cache/features/setup/setup.feature'))
+            ->withPaths('%paths.base%/vendor/ibexa/http-cache/features/setup/setup.feature'))
         ->withSuite((new Suite('setup-token'))
             ->withContexts(ConfigurationContext::class)
-            ->withPaths('%paths.base%/vendor/se7enxweb/http-cache/features/setup/invalidateToken.feature'))
+            ->withPaths('%paths.base%/vendor/ibexa/http-cache/features/setup/invalidateToken.feature'))
         ->withSuite((new Suite('setup-symfony-cache'))
             ->withContexts(FileContext::class)
-            ->withPaths('%paths.base%/vendor/se7enxweb/http-cache/features/setup/symfonyCache.feature'))
+            ->withPaths('%paths.base%/vendor/ibexa/http-cache/features/setup/symfonyCache.feature'))
         ->withSuite((new Suite('setup-translation-aware'))
             ->withContexts(ConfigurationContext::class)
-            ->withPaths('%paths.base%/vendor/se7enxweb/http-cache/features/setup/translationAware.feature')));
+            ->withPaths('%paths.base%/vendor/ibexa/http-cache/features/setup/translationAware.feature')));
