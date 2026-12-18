@@ -100,5 +100,6 @@ jobs:
 
   integration-tests:
       name: "REST integration tests"
+      if: github.repository_owner == 'ibexa'
       uses: ibexa/rest/.github/workflows/integration-tests-callable.yaml@6.0
       secrets: inherit
