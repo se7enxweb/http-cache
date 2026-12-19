@@ -8,6 +8,7 @@ on:
 
 jobs:
     symfony-cache:
+        if: github.repository_owner == 'ibexa'
         name: "Symfony Cache integration tests"
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
@@ -17,6 +18,7 @@ jobs:
             test-setup-phase-2: '--mode=standard --profile=httpCache --suite=setup'
         secrets: inherit
     varnish6:
+        if: github.repository_owner == 'ibexa'
         name: "Varnish 6 integration tests"
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
@@ -26,6 +28,7 @@ jobs:
             test-setup-phase-1: '--mode=standard --profile=httpCache --suite=setup'
         secrets: inherit
     varnish7:
+        if: github.repository_owner == 'ibexa'
         name: "Varnish 7 integration tests"
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
@@ -35,6 +38,7 @@ jobs:
             test-setup-phase-1: '--mode=standard --profile=httpCache --suite=setup'
         secrets: inherit
     varnish7-trusted-proxy:
+        if: github.repository_owner == 'ibexa'
         name: "Varnish 7 integration tests (trusted proxy)"
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
@@ -44,6 +48,7 @@ jobs:
             test-setup-phase-1: '--mode=standard --profile=httpCache --suite=setup'
         secrets: inherit
     varnish6-trusted-proxy:
+        if: github.repository_owner == 'ibexa'
         name: "Varnish 6 integration tests (trusted proxy)"
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
@@ -53,6 +58,7 @@ jobs:
             test-setup-phase-1: '--mode=standard --profile=httpCache --suite=setup'
         secrets: inherit
     varnish6-translation-aware:
+        if: github.repository_owner == 'ibexa'
         name: "Varnish integration tests (translation-aware)"
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
@@ -63,6 +69,7 @@ jobs:
             test-setup-phase-2: '--mode=standard --profile=httpCache --suite=setup'
         secrets: inherit
     varnish7-translation-aware:
+        if: github.repository_owner == 'ibexa'
         name: "Varnish 7 integration tests (translation-aware)"
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
@@ -73,6 +80,7 @@ jobs:
             test-setup-phase-2: '--mode=standard --profile=httpCache --suite=setup'
         secrets: inherit
     varnish6-token:
+        if: github.repository_owner == 'ibexa'
         name: "Varnish 6 integration tests with invalidate token"
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
@@ -83,6 +91,7 @@ jobs:
             test-setup-phase-2: '--mode=standard --profile=httpCache --suite=setup'
         secrets: inherit
     varnish7-token:
+        if: github.repository_owner == 'ibexa'
         name: "Varnish 7 integration tests with invalidate token"
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
@@ -93,6 +102,7 @@ jobs:
             test-setup-phase-2: '--mode=standard --profile=httpCache --suite=setup'
         secrets: inherit
     varnish9:
+        if: github.repository_owner == 'ibexa'
         name: "Varnish 9 integration tests"
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
@@ -102,6 +112,7 @@ jobs:
             test-setup-phase-1: '--mode=standard --profile=httpCache --suite=setup'
         secrets: inherit
     varnish9-trusted-proxy:
+        if: github.repository_owner == 'ibexa'
         name: "Varnish 9 integration tests (trusted proxy)"
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
@@ -111,6 +122,7 @@ jobs:
             test-setup-phase-1: '--mode=standard --profile=httpCache --suite=setup'
         secrets: inherit
     varnish9-translation-aware:
+        if: github.repository_owner == 'ibexa'
         name: "Varnish 9 integration tests (translation-aware)"
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
@@ -121,6 +133,7 @@ jobs:
             test-setup-phase-2: '--mode=standard --profile=httpCache --suite=setup'
         secrets: inherit
     varnish9-token:
+        if: github.repository_owner == 'ibexa'
         name: "Varnish 9 integration tests with invalidate token"
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
