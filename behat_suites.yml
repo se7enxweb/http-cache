@@ -2,7 +2,7 @@ httpCache:
     suites:
         symfonycache:
             paths:
-                - '%paths.base%/vendor/ibexa/http-cache/features/symfony'
+                - '%paths.base%/vendor/se7enxweb/http-cache/features/symfony'
             contexts:
                 - Ibexa\Behat\API\Context\TestContext
                 - Ibexa\Behat\API\Context\ContentTypeContext
@@ -15,7 +15,7 @@ httpCache:
                 - Ibexa\Behat\Browser\Context\ContentPreviewContext
         varnish6:
             paths:
-                - '%paths.base%/vendor/ibexa/http-cache/features/varnish'
+                - '%paths.base%/vendor/se7enxweb/http-cache/features/varnish'
             filters:
                 tags: '@varnish6&&~@translationAware&&~@trustedProxy' 
             contexts:
@@ -31,7 +31,7 @@ httpCache:
                 - Ibexa\HttpCache\Behat\Context\ProxyHeaderContext
         varnish6-translation-aware:
             paths:
-                - '%paths.base%/vendor/ibexa/http-cache/features/varnish'
+                - '%paths.base%/vendor/se7enxweb/http-cache/features/varnish'
             filters:
                 tags: '@varnish6&&~@translationNotAware&&~@trustedProxy' 
             contexts:
@@ -47,7 +47,7 @@ httpCache:
                 - Ibexa\HttpCache\Behat\Context\ProxyHeaderContext
         varnish7:
             paths:
-                - '%paths.base%/vendor/ibexa/http-cache/features/varnish'
+                - '%paths.base%/vendor/se7enxweb/http-cache/features/varnish'
             filters:
                 tags: '@varnish7&&~@translationAware&&~@trustedProxy' 
             contexts:
@@ -63,7 +63,7 @@ httpCache:
                 - Ibexa\HttpCache\Behat\Context\ProxyHeaderContext
         varnish-trusted-proxy:
             paths:
-                - '%paths.base%/vendor/ibexa/http-cache/features/varnish'
+                - '%paths.base%/vendor/se7enxweb/http-cache/features/varnish'
             filters:
                 tags: '@trustedProxy' 
             contexts:
@@ -79,7 +79,7 @@ httpCache:
                 - Ibexa\HttpCache\Behat\Context\ProxyHeaderContext
         varnish7-translation-aware:
             paths:
-                - '%paths.base%/vendor/ibexa/http-cache/features/varnish'
+                - '%paths.base%/vendor/se7enxweb/http-cache/features/varnish'
             filters:
                 tags: '@varnish7&&~@translationNotAware&&~@trustedProxy'
             contexts:
@@ -95,7 +95,7 @@ httpCache:
                 - Ibexa\HttpCache\Behat\Context\ProxyHeaderContext
         varnish9:
             paths:
-                - '%paths.base%/vendor/ibexa/http-cache/features/varnish'
+                - '%paths.base%/vendor/se7enxweb/http-cache/features/varnish'
             filters:
                 tags: '@varnish9&&~@translationAware&&~@trustedProxy'
             contexts:
@@ -111,7 +111,7 @@ httpCache:
                 - Ibexa\HttpCache\Behat\Context\ProxyHeaderContext
         varnish9-translation-aware:
             paths:
-                - '%paths.base%/vendor/ibexa/http-cache/features/varnish'
+                - '%paths.base%/vendor/se7enxweb/http-cache/features/varnish'
             filters:
                 tags: '@varnish9&&~@translationNotAware&&~@trustedProxy'
             contexts:
@@ -127,7 +127,7 @@ httpCache:
                 - Ibexa\HttpCache\Behat\Context\ProxyHeaderContext
         setup:
             paths:
-                - '%paths.base%/vendor/ibexa/http-cache/features/setup/setup.feature'
+                - '%paths.base%/vendor/se7enxweb/http-cache/features/setup/setup.feature'
             contexts:
                 - Ibexa\Behat\API\Context\TestContext
                 - Ibexa\Behat\API\Context\ContentTypeContext
@@ -137,16 +137,16 @@ httpCache:
                 - Ibexa\Behat\API\Context\RoleContext
         setup-token:
             paths:
-                - '%paths.base%/vendor/ibexa/http-cache/features/setup/invalidateToken.feature'
+                - '%paths.base%/vendor/se7enxweb/http-cache/features/setup/invalidateToken.feature'
             contexts:
                 - Ibexa\Behat\Core\Context\ConfigurationContext
         setup-symfony-cache:
             paths:
-                - '%paths.base%/vendor/ibexa/http-cache/features/setup/symfonyCache.feature'
+                - '%paths.base%/vendor/se7enxweb/http-cache/features/setup/symfonyCache.feature'
             contexts:
                 - Ibexa\Behat\Core\Context\FileContext
         setup-translation-aware:
             paths:
-                - '%paths.base%/vendor/ibexa/http-cache/features/setup/translationAware.feature'
+                - '%paths.base%/vendor/se7enxweb/http-cache/features/setup/translationAware.feature'
             contexts:
                 - Ibexa\Behat\Core\Context\ConfigurationContext
