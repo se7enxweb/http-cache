@@ -71,5 +71,7 @@
     "config": {
         "sort-packages": true,
         "allow-plugins": false
-    }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
 }
