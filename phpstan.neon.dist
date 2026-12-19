@@ -5,6 +5,7 @@ includes:
     - ignore-by-php-version.neon.php
 
 parameters:
+    reportUnmatchedIgnoredErrors: false
     level: 8
     paths:
         - src
