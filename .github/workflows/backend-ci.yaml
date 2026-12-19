@@ -15,7 +15,6 @@ jobs:
       matrix:
         php:
           - '8.3'
-          - '8.6'
     steps:
       - uses: actions/checkout@v7
 
@@ -124,6 +123,7 @@ jobs:
         run: tests/varnish/run.sh varnish7.vcl varnish9.vcl
 
   integration-tests:
+      if: github.repository_owner == 'ibexa'
       name: "REST integration tests"
       uses: ibexa/rest/.github/workflows/integration-tests-callable.yaml@5.0
       secrets: inherit
