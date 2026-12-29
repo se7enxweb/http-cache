@@ -167,8 +167,10 @@ class RoleIdentifyTest extends TestCase
      * @param list<array{string, string, list<string>}> $policies
      */
     #[DataProvider('policies')]
-    public function testUserInTheHash(array $policies, bool $expected): void
-    {
+    public function testUserInTheHash(
+        array $policies,
+        bool $expected
+    ): void {
         $list = [];
         foreach ($policies as [$module, $function, $identifiers]) {
             $limitations = [];
@@ -218,8 +220,10 @@ class RoleIdentifyTest extends TestCase
      *
      * @return array<string, mixed>
      */
-    private function parametersFor(array $assignments, array $groups = [12]): array
-    {
+    private function parametersFor(
+        array $assignments,
+        array $groups = [12]
+    ): array {
         $user = self::createStub(APIUser::class);
         $user->method('getUserId')->willReturn(14);
         $user->method('getVersionInfo')->willReturn(new VersionInfo(['contentInfo' => new ContentInfo(['id' => 14])]));
