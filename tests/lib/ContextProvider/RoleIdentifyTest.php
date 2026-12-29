@@ -148,6 +148,9 @@ class RoleIdentifyTest extends TestCase
         );
     }
 
+    /**
+     * @return iterable<string, array{list<array{string, string, list<string>}>, bool}>
+     */
     public static function policies(): iterable
     {
         return [
@@ -163,9 +166,13 @@ class RoleIdentifyTest extends TestCase
 
     /**
      * @dataProvider policies
+     *
+     * @param list<array{string, string, list<string>}> $policies
      */
-    public function testUserInTheHash(array $policies, bool $expected): void
-    {
+    public function testUserInTheHash(
+        array $policies,
+        bool $expected
+    ): void {
         $list = [];
         foreach ($policies as list($module, $function, $identifiers)) {
             $limitations = [];
@@ -209,8 +216,16 @@ class RoleIdentifyTest extends TestCase
         $this->assertSame(['5-Subtree' => ['/1/2/', '/1/5/']], $parameters['roleLimitationList']);
     }
 
-    private function parametersFor(array $assignments, array $groups = [12]): array
-    {
+    /**
+     * @param list<UserRoleAssignment> $assignments
+     * @param list<int> $groups locations of the groups
+     *
+     * @return array<string, mixed>
+     */
+    private function parametersFor(
+        array $assignments,
+        array $groups = [12]
+    ): array {
         $user = $this->createStub(APIUser::class);
         $user->method('getUserId')->willReturn(14);
         $user->method('getVersionInfo')->willReturn(new VersionInfo(['contentInfo' => new ContentInfo(['id' => 14])]));
