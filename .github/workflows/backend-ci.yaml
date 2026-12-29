@@ -47,8 +47,9 @@ jobs:
     runs-on: "ubuntu-26.04"
     strategy:
       matrix:
+        # Not PHP 7.4: the packages in require-dev can only be installed there in versions Composer refuses
+        # because of security advisories (php-http/client-common 2.8.1, which has the corrections, needs PHP 8.1)
         php:
-          - '7.4'
           - '8.3'
           - '8.4'
           - '8.6'
@@ -84,8 +85,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
+        # Not PHP 7.4: the packages in require-dev can only be installed there in versions Composer refuses
+        # because of security advisories (php-http/client-common 2.8.1, which has the corrections, needs PHP 8.1)
         php:
-          - '7.4'
           - '8.3'
           - '8.4'
           - '8.6'
