@@ -2,7 +2,7 @@
     "name": "se7enxweb/http-cache",
     "description": "HTTP cache handling for Ibexa DXP.",
     "type": "ibexa-bundle",
-    "license": "(GPL-2.0-only or proprietary)",
+    "license": "GPL-2.0-or-later",
     "replace": {
         "ezsystems/ezplatform-http-cache": "*",
         "ibexa/http-cache": "self.version"
